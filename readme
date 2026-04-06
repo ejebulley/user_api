@@ -1,0 +1,30 @@
+# Users CRUD API
+
+Simple Express.js CRUD API 
+
+## Features
+
+1.Create user
+2.Read users by role
+3.Update user
+4.Delete user
+
+## Run
+
+```bash
+npm install
+npm run dev
+```
+
+## Endpoints
+
+```http
+GET /users?role=all
+POST /users
+PATCH /users/:userId
+DELETE /users/:userId
+```
+
+## Note
+
+Uses an in-memory array for data storage.
